@@ -24,7 +24,7 @@
 - 💻 Strong foundation in **Java** and **Data Structures & Algorithms**
 - 🔍 Building a resume-ready project in **Social Media / Marketing Analytics**
 - 🌱 Working toward roles in **Data Analysis**
-- 📫 Reach me at **YOUR_EMAIL@example.com**
+- 📫 Reach me at **yashdreyar@gamil.com**
 
 ---
 
